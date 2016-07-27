@@ -1,5 +1,5 @@
 ## Overview
-This is the catkin workspace for the client-side HAMR software. It currently contains a single library- `hamr_interface`, which implements the communication protocol between some client and the HAMR.  
+This is the catkin workspace for the client-side HAMR software. It currently contains a single library, `hamr_interface`, which implements the communication protocol between some client and the HAMR.  
 
 ## Prerequisites for usage
 1) Python 2.7  
