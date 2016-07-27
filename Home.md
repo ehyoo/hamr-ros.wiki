@@ -18,7 +18,7 @@ This is the catkin workspace for the client-side HAMR software. It currently con
 6) Run other ROS files to communicate with the node.
 
 ## Pipeline  
-To describe the current communication process, let us take for example the `joystick_controller` example. Once the Arduino is initialized and the `joystick_controller` is run, there are two nodes and two topics. The nodes are:
+To describe the current communication process, let us take for example the `joystick_controller` example. Once the Arduino is initialized and the `joystick_controller` is run, there are two nodes and two topics. The nodes are:  
 1) `joystick_controller`  
 2) `hamr`  
 and the topics are:  
