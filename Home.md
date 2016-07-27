@@ -21,7 +21,7 @@ This is the catkin workspace for the client-side HAMR software. It currently con
 To describe the current communication process, let us take for example the `joystick_controller` example. Once the Arduino is initialized and the `joystick_controller` is run, there are two nodes and two topics. The nodes are:
 1) `joystick_controller`  
 2) `hamr`  
-and the topics are:
+and the topics are:  
 1) `/hamr_command`  
 2) `/hamr_state`  
 The `joystick_controller` is a ROS node that is a subclass of the class `hamr_controller`, which provides a useful abstraction for sending commands to the HAMR. All other ROS nodes that communicate with the HAMR should be a subclass of `hamr_controller`. `hamr` is the node representation of the HAMR. The `hamr` node continuously sends a stream of `hamr_state.msg` through the `/hamr_state` topic. When a button is pressed on the joystick, a message is sent through `/hamr_command`. 
