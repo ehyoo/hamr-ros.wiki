@@ -13,9 +13,9 @@ This is the catkin workspace for the client-side HAMR software. It currently con
   -Place the Arduino libraries into the `libraries` directory in your `Arduino` directory.  
   -Flash the HAMR_embedded.ino code to the Arduino via the Arduino IDE after ROS Arduino library generation seen in step 4.  
 3) Place the `hamr_interface` library into your catkin workspace and `catkin_make`.  
-4) Generate the ROS Arduino libraries using the command `rosrun rosserial_arduino make_libraries.py [path to your Arduino Library directory]` 
-5) Initialize the Arduino as a ROS node through `roslaunch hamr_interface hamr_setup.launch`
-6) Run other ROS files to communicate with the node.
+4) Generate the ROS Arduino libraries using the command `rosrun rosserial_arduino make_libraries.py [path to your Arduino Library directory]`   
+5) Initialize the Arduino as a ROS node through `roslaunch hamr_interface hamr_setup.launch`  
+6) Run other ROS files to communicate with the node.  
 
 ## Pipeline  
 To describe the current communication process, let us take for example the `joystick_controller` example. Once the Arduino is initialized and the `joystick_controller` is run, there are two nodes and two topics. The nodes are:  
